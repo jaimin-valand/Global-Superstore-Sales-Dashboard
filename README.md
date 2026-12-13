@@ -51,7 +51,7 @@ The dataset contains:
 
 # 📊 Executive Dashboard
 
-![Executive Dashboard](Images/Executive dashboard.png)
+![Executive Dashboard](Images/Executive_Dashboard.png)
 
 ## Description
 
@@ -82,7 +82,7 @@ This dashboard enables management to quickly monitor business performance and id
 
 # 📦 Product Details Dashboard
 
-![Product Dashboard](Images/Product dashboard.png)
+![Product Dashboard](Images/Product_Dashboard.png)
 
 ## Description
 
@@ -105,7 +105,7 @@ This dashboard helps identify the best-performing products, customer purchasing 
 
 # 🌍 Regional Analysis Dashboard
 
-![Regional Analysis](Images/Regional analysis.png)
+![Regional Analysis](Images/Regional_Analysis.png)
 
 ## Description
 
